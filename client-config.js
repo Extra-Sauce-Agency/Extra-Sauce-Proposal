@@ -6,69 +6,90 @@
 const CLIENT = {
 
   // ── Hero section ──────────────────────────────────────────────
-  prospectName:      'Phoenix1',
-  prospectInitials:  'P1',      
-  date:           'June 2026',
-  engagementType: 'Content Engine & Creator Activation',
+  prospectName:      'Dentacloud',
+  prospectInitials:  'DC',      
+  date:           'August 2026',
+  engagementType: 'Thought Leadership Content Flywheel',
   tagline:        'Introducing The Sauce Recipe™',
 
   // ── Overview: headline ────────────────────────────────────────
-  overviewTitle:   "This isn't JUST content.",
-  overviewTitleEm: "It's a new profitable revenue channel.",
+  overviewTitle:   "This isn't just content.",
+  overviewTitleEm: "It's a profitable revenue stream",
 
   // ── Overview: body paragraphs ─────────────────────────────────
-  overviewBody1: `The client has unique thought leadership in this space with their CEO and this is a high leverage strength to begin influencing their audience via LinkedIn, Twitter, Instagram, and YouTube. The company has already produced founder-led content that is resonating very well with qualified buyers on channels like LinkedIn.`,
+  overviewBody1: `The client has unique thought leadership in this space with their CEO. $650M+ in facilitated practice transactions, 100+ practices sold, and a 90-day close that makes traditional brokers look slow. You have the credibility. What you need next is a content revenue system that turns that credibility into a steady flow of dentists starting their free valuation.`,
 
-  overviewBody2: `The Sauce Recipe is exclusively designed to help build a realm of influence around the CEO because it helps produce authority content and strategic outbound done from their personal LinkedIn account to key buyers. Our clients see traction within 45 days and revenue within 90 days`,
+  overviewBody2: `The Sauce Recipe is designed to help build a realm of influence around the C-suite team on platforms like LinkedIn, YouTube, and Instagram to pull in curious practice owners.`,
 
   // ── Overview: three callout cards ────────────────────────────
   callout1Lbl: 'The Asset',
-  callout1Val: '24/7 Content flywheel to stay top of mind & fractional sales support',
+  callout1Val: 'Build a content asset bank of thought leadership content to support Marketing & Sales',
 
   callout2Lbl: 'The Engine',
-  callout2Val: 'Stay top of mind and build influence in the athlete community via founder-led and athlete content',
+  callout2Val: 'Executive-led content engine built around the CEO with only 2-4hrs/mo of their time.',
 
   callout3Lbl: 'The Outcome',
-  callout3Val: 'Generate 10-16 qualified meetings/mo with rink operators, facility managers, field owners, team owners, and organization owners',
+  callout3Val: 'Our clients see traction within 45 days and revenue within 90 days. On average, clients receive 10-16 sales opportunities/mo',
+
+  // ── Section 02: The Typical Problem ─────────────────────────────
+  problemTitle:   'Practice owners and partners want to know your C-suite.',
+  problemTitleEm: 'Your C-suite is too busy to make content.',
+  problemBody: `Trust in a decision this big comes from the executive team running the show. The Sauce Recipe™ builds that relationship with only 2-4hrs/mo of the C-suite’s time.`,
+  problemBullets: [
+    `Dr. John is in the trenches running the business. Closing deals, managing practice transactions, and building partnerships doesn't leave room for a consistent posting schedule. That's not a content problem. It's a time problem, and it's the reason most C-suite teams stay invisible.`,
+    `A decision this personal doesn't get made from a logo. A dentist deciding whether to sell their life's work, or a DSO deciding who to trust with the next acquisition, wants to know the person on the other side of that decision before they engage.`,
+    `Canva graphics from a template keeps the channels active, but it doesn't put Dr. John or your leadership team in front of anyone. Volume and trusted visibility are two different problems.`,
+  ],
 
   // ── Investment section ────────────────────────────────────────
   // price: plain number, no $ or commas. cadence: 'mo' or 'one-time'
-  investTitle:   'The path we\'re recommending',
+  investTitle:   'The path we’re recommending',
   investTitleEm: 'for you.',
-  investBody:    'Based on our conversations, here\'s the specific engagement built around your goals, your team, and your timeline.',
+  investBody: `We recommend starting with the thought leadership content engine & building the foundation towards the Webinar/Podcast Revenue Engine.`,
 
   tiers: [
     {
-      name:    'Founder-led Revenue System',
+      name:    'Thought Leadership Revenue Engine',
       price:   5500,
       cadence: 'mo',
       includes: [
-        'Content Management (20 assets/mo)',
-        'ABM & pipeline funnel guidance',
-        'Creative & Narrative Development',
+        'Content Production (3 x 1hr content calls/mo = 15-20 assets/mo)',
+        'Creative Direction & Narrative Development',
+        'Distribution Management: LinkedIn, YouTube, Instagram',
         'Performance Measurement',
-        'Executive Brand Development',
-        'Platform Management: LinkedIn, YouTube, Instagram, Twitter',
-        'LinkedIn Outbound & social selling',
+        'C-suite Personal Brand Development',
+        'LinkedIn Outbound & social selling support',
       ],
     },
     {
-      name:    'Creator Management (Athletes)',
-      price:   3000,
+      name:    'Webinar/Podcast Revenue Engine',
+      price:   9500,
       cadence: 'mo',
       includes: [
-        'Up to 400 outreaches/month',
-        'Influencer/athlete Sourcing & Vetting',
-        'Creative & Narrative Development',
+        'Bi-weekly Podcast or Monthly Webinar Management (~4hrs/mo of CEO’s time)',
+        'Creative Direction & Narrative Development',
+        'Distribution Management: Social Media, Website, Newsletter',
+        'Community Management',
+        'Email List Growth Management',
+        'High-Value Guest Sourcing',
+        'ABM & Sales Enablement',
         'Performance Measurement',
-        'Contract Negotiation (rates, usage rights, exclusivity terms)',
-        'Creator Asset Management',
+      ],
+    },
+    {
+      name:    'Design & Social Support',
+      price:   'Custom Pricing',
+      cadence: 'one-time',
+      includes: [
+        'Manny’s rate: $250/hr, or $4000/mo for 30 hours — content systems and content-led pipeline optimization',
+        'Creative Execution: Scoped per project — video production, editing, graphic design, animation',
+        'Technical copywriting: Scoped per project — blogs, whitepapers',
       ],
     },
   ],
 
   // Disclaimer shown below the total price bar. Leave as '' to hide.
-  disclaimer: 'Summer Special — Sign by July 1 and save 40% on your first 3 months (6-month contract)',
+  disclaimer: 'First Payment - $5500/mo',
 
   // ── Timeline section ──────────────────────────────────────────
   timelineTitle:   'What the first',
@@ -76,53 +97,50 @@ const CLIENT = {
   timeline: [
     {
       period: 'Month 1',
-      phase:  'Foundation',
+      phase:  'Content Foundation',
       items: [
         'Kickoff call: align on goals, messaging, and content themes',
+        '2 x 1hr content calls with the CEO',
+        'Audience deep-dive and competitive analysis to find white space',
+        'Define core narrative, positioning, and messaging',
+        'Content calls repurposed into various formats: short-form videos, carousels, text posts, infographics',
+        'Optimize demand capture touchpoints: Founder’s LinkedIn and company socials',
+        'Build Tier 1 and Tier 2 buyer lists to target on LinkedIn',
         'Tech stack integration — Slack, Notion, Google Drive, Analytics, CRM',
-        'ICP deep-dive and buyer psychology mapping',
-        'Build Tier 1 and Tier 2 buyer lists',
-        'Competitive landscape analysis to find white space',
-        'Core narrative, positioning, and messaging hierarchy locked',
-        'Founder-led content angles mapped, athlete partnership targets identified',
-        'First 4–6 content assets shot, edited, and queued',
-        'LinkedIn sales campaign is live',
       ],
     },
     {
-      period: 'Months 2–4',
-      phase:  'Content & Creator Engine',
+      period: 'Months 2-4',
+      phase:  'Content Engine',
       items: [
-        'Organic content live on LinkedIn, YouTube, Instagram, and X',
-        'Footage repurposed into short-form clips, carousels, and written posts',
-        'Co-created content with athlete partners running alongside founder content',
-        'Content workflows established to sustain weekly output across all channels',
-        'First performance data in — what resonates gets doubled down on',
-        'Traction visible by day 45. Revenue impact begins by day 90',
+        'Organic content live on LinkedIn, YouTube, and Instagram',
+        'Monthly content calls with the CEO',
+        'LinkedIn outbound & social selling campaign activated',
+        'Content asset bank being built to support Marketing & Sales',
+        'Find best-performing organic assets to double down on',
       ],
     },
     {
-      period: 'Months 4–6',
-      phase:  'Revenue Growth',
+      period: 'Months 4-6',
+      phase:  'Capture Demand',
       items: [
+        'Content engagement climbing and traffic flowing to the valuation tool by day 90',
         'Inbound inquiries begin arriving through social discoverability',
-        'LinkedIn outbound reply rates climb as sequences refine against real data',
-        'Outreach expands into new facility verticals — ice rinks, indoor basketball courts',
-        '10–16 qualified opportunities a month in the DMs with investors and buyers',
+        'Outbound reply rates climb as sequences refine and trust is built through content',
       ],
     },
     {
-      period: 'Months 6–12',
-      phase:  'Paid Amplification',
+      period: 'Months 6-12',
+      phase:  'Scale Efforts',
       items: [
-        'Best-performing organic content repurposed as paid creative',
-        'Paid amplification accelerates booked calls at a lower CAC than cold outbound',
         'Follower growth and engagement compound across every channel',
-        'Category leader recognition builds — reply and booking rates rise across sales',
+        'Category leader recognition builds, reply and booking rates rise across sales',
         'Revenue attribution reporting ties pipeline back to content and outbound performance',
-        'The system runs on its own momentum — doubling down on what works, keeping you top-of-mind',
+        'The system compounds. Assets are built, a library of proof, and keeping you top-of-mind',
+        'Paid ads accelerate booked calls at a lower CAC using best-performing organic content.',
       ],
     },
   ],
+
 
 };

@@ -381,10 +381,10 @@
 <section id="problem" class="section off">
   <div class="inner">
     <span class="sec-label r">02 — The Typical Problem</span>
-    <h2 class="sec-title r">Content without a capture system<br>doesn't generate pipeline.<br><em>It generates views.</em></h2>
-    <p class="sec-body r">Most B2B content builds awareness and stops. No outbound alignment. No demand capture. No pipeline. The Sauce Recipe™ connects all three.</p>
+    <h2 class="sec-title r"><span id="cfg-problem-title">Content without a capture system doesn't generate pipeline.</span><br><em id="cfg-problem-title-em">It generates views.</em></h2>
+    <p class="sec-body r" id="cfg-problem-body">Most B2B content builds awareness and stops. No outbound alignment. No demand capture. No pipeline. The Sauce Recipe™ connects all three.</p>
     <div class="divider r"></div>
-    <ul class="blist rs">
+    <ul class="blist rs" id="cfg-problem-list">
       <li><strong>Most B2B content builds 'commodity content.'</strong> Everyone in your market is copying the same content and your audience is scrolling right by it — and quietly crossing you off their shortlist of vendors.</li>
       <li><strong>More sales reps or in-house content teams cost too much.</strong> B2B customer acquisition costs have risen 60%+ year-over-year. An in-house content flywheel runs up to $42K per month in payroll alone — before tools, before ramp-up time, and before a single qualified lead comes in.</li>
       <li><strong>Not using your highest leveraged asset.</strong> Your executives have expertise your buyers are actively searching for, but they aren't visible. 77% of B2B buyers are more likely to purchase from a company whose executives are active on social media.</li>
@@ -721,6 +721,13 @@
     set('cfg-callout2-val',     CLIENT.callout2Val);
     set('cfg-callout3-lbl',     CLIENT.callout3Lbl);
     set('cfg-callout3-val',     CLIENT.callout3Val);
+    if (CLIENT.problemTitle)   set('cfg-problem-title',    CLIENT.problemTitle);
+    if (CLIENT.problemTitleEm) set('cfg-problem-title-em', CLIENT.problemTitleEm);
+    if (CLIENT.problemBody)    set('cfg-problem-body',     CLIENT.problemBody);
+    if (CLIENT.problemBullets && CLIENT.problemBullets.length) {
+      const pl = document.getElementById('cfg-problem-list');
+      if (pl) pl.innerHTML = CLIENT.problemBullets.map(b => `<li>${b}</li>`).join('');
+    }
     if (CLIENT.investTitle)    set('cfg-invest-title',    CLIENT.investTitle);
     if (CLIENT.investTitleEm)  set('cfg-invest-title-em', CLIENT.investTitleEm);
     if (CLIENT.investBody)     set('cfg-invest-body',     CLIENT.investBody);
