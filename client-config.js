@@ -29,11 +29,11 @@ const CLIENT = {
   callout2Val: 'Executive-led content engine built around the CEO with only 2-4hrs/mo of their time.',
 
   callout3Lbl: 'The Outcome',
-  callout3Val: 'Our clients see traction within 45 days and revenue within 90 days. On average, clients receive 10-16 sales opportunities/mo',
+  callout3Val: 'Our clients see traction within 45 days and revenue within 90 days. On average, clients receive 10-16 sales opportunities/mo from our content engines',
 
   // ── Section 02: The Typical Problem ─────────────────────────────
-  problemTitle:   'Practice owners and partners want to know your C-suite.',
-  problemTitleEm: 'Your C-suite is too busy to make content.',
+  problemTitle:   'Practice owners and partners want to know your C-suite',
+  problemTitleEm: 'but your CEO is too busy to waste hours on content.',
   problemBody: `Trust in a decision this big comes from the executive team running the show. The Sauce Recipe™ builds that relationship with only 2-4hrs/mo of the C-suite’s time.`,
   problemBullets: [
     `Dr. John is in the trenches running the business. Closing deals, managing practice transactions, and building partnerships doesn't leave room for a consistent posting schedule. That's not a content problem. It's a time problem, and it's the reason most C-suite teams stay invisible.`,
@@ -88,8 +88,11 @@ const CLIENT = {
     },
   ],
 
+  // Overrides the auto-summed total in the "First payment" bar. Leave undefined to sum all tiers.
+  firstPayment: 5500,
+
   // Disclaimer shown below the total price bar. Leave as '' to hide.
-  disclaimer: 'First Payment - $5500/mo',
+  disclaimer: '',
 
   // ── Timeline section ──────────────────────────────────────────
   timelineTitle:   'What the first',

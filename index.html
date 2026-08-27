@@ -745,7 +745,9 @@
             <ul class="svc-features">${items}</ul>
           </div>`;
         }).join('');
-        const total = CLIENT.tiers.reduce((s, t) => s + (typeof t.price === 'number' ? t.price : parseInt(String(t.price).replace(/[$,]/g, ''), 10) || 0), 0);
+        const total = typeof CLIENT.firstPayment !== 'undefined'
+          ? (typeof CLIENT.firstPayment === 'number' ? CLIENT.firstPayment : parseInt(String(CLIENT.firstPayment).replace(/[$,]/g, ''), 10) || 0)
+          : CLIENT.tiers.reduce((s, t) => s + (typeof t.price === 'number' ? t.price : parseInt(String(t.price).replace(/[$,]/g, ''), 10) || 0), 0);
         const disclaimer = CLIENT.disclaimer ? `<div class="total-disclaimer">${CLIENT.disclaimer}</div>` : '';
         tg.innerHTML = `<div class="svc-stack">${cards}</div><div class="total-bar r"><div class="total-label">First payment</div><div class="total-right"><div class="total-amount">CAD ${fmt(total)}</div>${disclaimer}</div></div>`;
       }
